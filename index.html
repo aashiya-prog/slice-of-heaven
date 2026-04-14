@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slice of Heaven | Pizzeria</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff8f0;
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #b22222, #ff6347);
+      color: white;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe4c4;
+    }
+
+    .hero {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      color: white;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .hero-content h2 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ffcc00;
+      color: #222;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffd84d;
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 70px 50px;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      color: #b22222;
+      margin-bottom: 20px;
+    }
+
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .menu-item {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-10px);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .menu-item h3 {
+      margin: 15px 0 10px;
+      color: #b22222;
+    }
+
+    .menu-item p {
+      padding: 0 15px 20px;
+      color: #555;
+    }
+
+    .about {
+      background: #fff0e6;
+    }
+
+    .contact {
+      background: #b22222;
+      color: white;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .floating {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🍕 Slice of Heaven</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2 class="floating">Fresh. Cheesy. Heavenly.</h2>
+      <p>Serving hot, delicious pizza made with love and the freshest ingredients.</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2 class="section-title">Our Best Sellers</h2>
+    <p>Take a bite of happiness with our most loved pizzas.</p>
+
+    <div class="menu-container">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=80" alt="Pepperoni Pizza">
+        <h3>Pepperoni Delight</h3>
+        <p>Loaded with cheese and spicy pepperoni for the perfect classic taste.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80" alt="Veggie Pizza">
+        <h3>Garden Fresh Veggie</h3>
+        <p>A colorful mix of fresh vegetables, mozzarella, and rich tomato sauce.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=800&q=80" alt="Cheese Pizza">
+        <h3>Cheese Heaven</h3>
+        <p>Simple, cheesy, and absolutely satisfying with a golden crispy crust.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About Us</h2>
+    <p>
+      At <strong>Slice of Heaven</strong>, we believe pizza should be more than food — it should be an experience.
+      Our pizzeria combines fresh ingredients, handmade dough, rich sauces, and lots of love to create every slice.
+      Whether you're dining with friends or ordering for family night, we promise flavor in every bite.
+    </p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title" style="color:white;">Contact Us</h2>
+    <p>📍 123 Main Street, Erie, PA</p>
+    <p>📞 (814) 555-1234</p>
+    <p>📧 hello@sliceofheaven.com</p>
+    <p>🕒 Open Daily: 11:00 AM - 11:00 PM</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Slice of Heaven Pizzeria. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
